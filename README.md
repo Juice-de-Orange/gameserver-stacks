@@ -1,5 +1,8 @@
 # gameserver-stacks
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 **Run your own game servers from a web dashboard on one Docker host: add a server in the
 browser, and it downloads, configures, starts, backs up and restores it for you.**
 
